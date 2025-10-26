@@ -2,18 +2,23 @@
 import Layout from '../layouts/Layout.astro';
 import Markdown from '../components/Markdown.astro';
 
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
+const intro = `
+Armstead Investments L.L.C. is a local real estate investment company dedicated to building long-term value through responsible property ownership and management.
+`;
 
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
+const services = `
+## Our Focus
+
+We specialize in acquiring underutilized residential properties, making targeted renovations to improve safety and livability, and providing consistent, professional property management.
+
+## Our Approach
+
+Our approach balances disciplined investment criteria with a commitment to improving neighborhoods and creating quality rental homes. Whether working with homeowners, investors, or tenants, we prioritize transparency, responsiveness, and results.
 `;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Armstead Investments L.L.C.">
+    <h1 class="mb-6 text-4xl font-bold">About Us</h1>
+    <Markdown content={intro} class="mb-12 text-xl leading-relaxed text-gray-700" />
+    <Markdown content={services} class="mb-10 text-lg space-y-8" />
 </Layout>
